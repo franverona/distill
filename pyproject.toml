@@ -5,7 +5,7 @@ description = "URL summarizer API powered by a local LLM via Ollama"
 requires-python = ">=3.12"
 dependencies = [
     "fastapi[standard]>=0.165.0",
-    "httpx>=0.28.1",
+    "httpx>=0.29.0",
     "beautifulsoup4>=4.15.0",
     "pydantic>=2.14.4",
     "pydantic-settings>=2.16.3",
